@@ -20,6 +20,7 @@ https://github.com/peterkvt80/vbit2/wiki
 ## Install vbit.py
 Install by copying the files.
 ```
+mkdir ~/vbit-py
 cd ~/vbit-py
 git clone https://github.com/peterkvt80/vbit-py.git
 ```
