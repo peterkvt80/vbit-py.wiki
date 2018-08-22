@@ -29,4 +29,25 @@ cd ~/vbit-py
 ./vbit
 ```
 ## Set vbit.py to autostart.
-~todo
+Create a file ./run and add:
+```
+#!/bin/sh
+until /home/pi/vbit-py/vbit > /dev/null; do
+    echo "VBIT-Pi crashed. Restarting..." >&2
+    sleep 1
+done
+```
+Then create the file /etc/systemd/system/vbit-py.service and type in:
+```
+[Unit]
+Description=VBIT-Py Teletext Service
+[Service]
+ExecStart=/home/pi/run &
+[Install]
+WantedBy=multi-user.target
+```
+Then enable the VBIT-Py to start as a service.
+```
+sudo systemctl enable vbit-py
+```
+The system will automatically start on reboot.
