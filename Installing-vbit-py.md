@@ -25,7 +25,7 @@ git clone https://github.com/peterkvt80/vbit-py.git
 ```
 ## Install Python Libraries
 ```
-sudo apt-get install python3-dev i2c-tools rpi.gpio python3-smbus python3-spidev python3-numpy
+sudo apt-get install python3-dev i2c-tools python3-rpi.gpio python3-smbus python3-spidev python3-numpy
 ```
 ## Run vbit.py manually
 ```
